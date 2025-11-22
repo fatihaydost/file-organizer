@@ -1,6 +1,6 @@
 # Dosya Düzenleyici (Python)
 
-Basit ve kullanışlı bir araçla klasörünüzdeki dosyaları uzantılarına göre otomatik olarak alt klasörlere taşıyabilirsiniz. Uygulama hem komut satırı (CLI) hem de Tk tabanlı grafik arayüz (GUI) içerir. Github üzerinde paylaşılmaya hazırdır.
+Basit ve kullanışlı bir araçla klasörünüzdeki dosyaları uzantılarına göre otomatik olarak alt klasörlere taşıyabilirsiniz. Uygulama hem komut satırı (CLI) hem de Tk tabanlı grafik arayüz (GUI) içerir.
 
 ## Özellikler
 
@@ -10,24 +10,15 @@ Basit ve kullanışlı bir araçla klasörünüzdeki dosyaları uzantılarına g
 - Taşınan dosyalar için kayıt listesi (log) oluşturma
 - Türkçe GUI ile klasör seçimi ve sonuçların log alanında görüntülenmesi
 
-## Kurulum
-
-```bash
-git clone <repo-url>
-cd File-Organizer-Python
-python3 -m venv .venv && source .venv/bin/activate  # İsteğe bağlı
-python3 -m pip install --upgrade pip                # Gereksinim yok, standart kütüphane yeterli
-```
-
-## Kullanım
 
 ### GUI
 
 ```bash
 python3 fileorganizer.py
 ```
+### Kullanımı
 
-Komut parametresi verilmezse GUI otomatik açılır. “Klasör Seç” butonuyla hedef klasörü seçin, ayarları (gizli dosyaları atla, alt klasörleri tara, bilinmeyenleri taşı) işaretleyin ve “Çalıştır” butonuna basın. İşlem özeti ve tek tek taşınan dosyalar log kutusunda listelenir.
+“Klasör Seç” butonuyla hedef klasörü seçin, ayarları (gizli dosyaları atla, alt klasörleri tara, bilinmeyenleri taşı) işaretleyin ve “Çalıştır” butonuna basın. İşlem özeti ve tek tek taşınan dosyalar log kutusunda listelenir.
 
 ### CLI
 
@@ -35,7 +26,7 @@ Komut parametresi verilmezse GUI otomatik açılır. “Klasör Seç” butonuyl
 python3 fileorganizer.py <klasör-yolu> [seçenekler]
 ```
 
-Desteklenen bayraklar:
+Desteklenen secenekler:
 
 - `--gui` → CLI yerine GUI aç
 - `--recursive` → Alt klasörleri de tara
@@ -57,14 +48,3 @@ python3 fileorganizer.py ~/Downloads --recursive --log organize.log
 3. `organize_files`, seçilen klasördeki dosyaları tarar; uzantısına göre ilgili alt klasöre taşır.
 4. Aynı isimde dosya varsa `_ensure_unique_path` ek numarayla yeni bir ad üretir.
 5. Sonuçlar `OrganizeResult` yapısında tutulur ve hem CLI hem GUI bu bilgiyi kullanır.
-
-## Katkıda Bulunma
-
-1. Depoyu forklayın ve yeni bir dal açın.
-2. Değişikliklerinizi yapın, `python3 -m py_compile fileorganizer.py` ile sözdizimi kontrolünü çalıştırın.
-3. README’ye gerekiyorsa güncelleme ekleyin.
-4. Pull request gönderin.
-
-## Lisans
-
-Bu repo herhangi bir lisans dosyası içermiyor; paylaşırken ihtiyaçlarınıza göre lisans seçmeyi unutmayın.
