@@ -2,6 +2,11 @@
 
 Modern, şık ve güçlü bir dosya düzenleme aracı. Klasörünüzdeki dosyaları saniyeler içinde türlerine veya tarihlerine göre organize edin.
 
+## Arayüz
+
+<img width="790" height="621" alt="Ekran görüntüsü 2025-11-22 155740" src="https://github.com/user-attachments/assets/90f25ebb-4eb7-4f02-aa50-4564099655ea" />
+
+
 ## 🚀 Özellikler
 
 *   **Modern Arayüz:** CustomTkinter ile geliştirilmiş, karanlık mod destekli şık tasarım.
@@ -56,11 +61,6 @@ Proje `FileOrganizerEngine` sınıfı üzerine kuruludur. Bu yapı sayesinde iş
 *   **Konfigürasyon:** Özel kurallar `organizer_config.json` dosyasında saklanır.
 *   **Log:** İşlem detayları arayüzdeki log penceresinde ve isteğe bağlı olarak dosyada tutulur.
 
-## 🤝 Katkıda Bulunma
-
-1.  Forklayın.
-2.  Yeni özellik ekleyin veya hata düzeltin.
-3.  Pull Request gönderin.
 
 ## 📄 Lisans
 
